@@ -35,7 +35,7 @@ export default function Footer({ site, year }) {
       <p>© {year} Sublevel Audio B.V. All sounds royalty-free.</p>
       <p className="mono">Made after dark · 51.92° N</p>
     </div>
-    <p className="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>
+    <p className="theme-credit">Free theme by <a href="https://dreamrdesign.com" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>
   </footer>
 {site.chatsy_agent_id && (<>
 <script src="https://cdn.jsdelivr.net/npm/chatsy@latest/dist/chatsy.min.js" data-agent-id={site.chatsy_agent_id} data-button-background-color="#ff5a3c" data-button-text-color="#000000"></script>
